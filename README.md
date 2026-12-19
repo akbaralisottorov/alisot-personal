@@ -65,12 +65,13 @@ Sog‘liq tekshiruvi: `GET /api/health`.
 - Uzbek / Russian / English til tanlash.
 - Light / dark rejim.
 - Mobil navigatsiya va responsive layout.
-- Aloqa formasi FastAPI `/api/contact` endpointiga yuboriladi.
-- CV PDF hali tayyorlanmagan.
-- Profil fotosi uchun `public/images/akbarali-original.jpeg` fayli repozitoriyda mavjud bo‘lishi kerak; hozircha UI monogramma fallbackini ko‘rsatadi.
+- Aloqa formasi backend manzili sozlanguncha vaqtincha o‘chirilgan.
+- CV PDF hali tayyorlanmagan va yuklash tugmasi faol emas.
+- Profil rasmi GitHub’dagi tasdiqlangan akkaunt avataridan olinadi.
+- Telegram, Instagram va LinkedIn uchun shaxsiy URL’lar taqdim etilmagani sababli noto‘g‘ri umumiy havolalar ko‘rsatilmaydi.
 
 ## Deployment
 
-Frontend Vercel’da, backend esa alohida FastAPI hosting muhitida ishlashi kerak. Vercel project environment’da `VITE_API_URL` ni backend URL’iga sozlang. Backend `CORS_ORIGINS` ichida production frontend domenini ko‘rsating.
+Frontend Vercel’da, backend esa alohida FastAPI hosting muhitida ishlashi kerak. Hozirgi Vercel loyihasida `VITE_API_URL` environment variable mavjud emas va backend deployment manzili tasdiqlanmagan. Aloqa formasini ishga tushirish uchun FastAPI backendni joylashtiring, `VITE_API_URL` ni Vercel Production va Preview muhitlariga kiriting, hamda backend `CORS_ORIGINS` ichida production frontend domenini ko‘rsating.
 
 Haqiqiy domen va ijtimoiy profil havolalarini faqat tekshirilgan manzillar bilan kiriting.
